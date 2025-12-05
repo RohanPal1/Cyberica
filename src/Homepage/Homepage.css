@@ -1,0 +1,220 @@
+.gloock-regular {
+    font-family: "Gloock", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.unbounded {
+    font-family: "Unbounded", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+.left-box {
+    background-color: #052343;
+    border-radius: 10px;
+}
+
+.heading-text {
+    color: white;
+}
+
+.mybtn {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 35px 10px 35px;
+    border-radius: 20px;
+}
+
+.header-button {
+    margin-bottom: 20px;
+}
+
+.floatImg {
+    position: relative;
+    top: -30px;
+    left: -140px;
+}
+
+.read-more-btn {
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 30px 10px 30px;
+    border-radius: 20px;
+    background-color: #C81E61;
+}
+
+.read-more-btn:hover {
+    background-color: #052343;
+    transition: all 0.7s ease-in;
+}
+
+.learn-more-button {
+    background-color: #C81E61;
+    border-color: #C81E61;
+}
+
+.learn-more-button:hover {
+    background-color: white;
+    transition: all 0.7s ease-in;
+    border-color: #C81E61;
+    color: #052343;
+}
+
+
+.carousel-item img {
+    height: 250px;
+}
+
+.count-card {
+    background-color: #F1F6FC;
+    border-radius: 15px;
+    padding: 20px;
+    height: 170px;
+}
+
+.plus-sign {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.Vector_Image {
+    position: relative;
+    left: 50px;
+    top: -30px;
+}
+
+.Person_Icon {
+    position: relative;
+    left: -40px;
+}
+
+.slide_image {
+    width: 100px;
+}
+
+.slick-dots {
+    visibility: hidden;
+}
+
+.brands-card {
+    background-color: #F1F6FC;
+    border-radius: 15px;
+}
+
+.brands-slider {
+    background-color: #F1F6FC;
+    border-radius: 15px;
+}
+
+.card-1 {
+    background-color: #FFCFE2;
+    border-radius: 15px;
+    height: 100%;
+    
+}
+
+.card-2 {
+    background-color: #E4EFFD;
+    border-radius: 15px;
+    height: 100%;
+}
+.card-3 {
+    background-color: #D9D2F3;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.color-line {
+    border: 5px solid #C81E61;
+    border-radius: 5px;
+    width: 36%;
+    position: relative;
+    top: -8px;
+}
+
+.services-area {
+    background-color: #052343;
+    border-radius: 15px;
+}
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.Arrow_button_link {
+    border-radius: 50%;
+    padding: 20px;
+    border: 1px solid white;
+}
+
+.Arrow_button_link:hover {
+    background-color: #C81E61;
+    transition: all 0.7s ease-in;
+}
+
+
+.left-section {
+    display: grid;
+    gap: 20px;
+    align-items: center;
+    grid-template-columns: 0.1fr 1fr 1.7fr;
+}
+
+.right-section {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 2fr 0.5fr;
+}
+
+
+
+.intro {
+  height: auto;
+  min-height: 100vh;
+  text-align: center;
+  background-color: teal;
+}
+
+
+
+.count-number {
+    position: relative;
+    top: -85px;
+    left: 10px;
+}
+
+.heading-texts {
+    position: relative;
+    top: -30px;
+}
+
+.Client-Success-section {
+    background-color: #E4EFFD;
+    border-radius: 25px;
+}
+
+.slick-next::before, .slick-prev::before {
+    font-size: 20px;
+    line-height: 1;
+    opacity: .75;
+    color: #111;
+    border: 1px solid #1b89ea;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+
+.row-card {
+    transition: all 0.7s ease-in-out;
+}
+
+.row-card:hover {
+    transform: scale(0.9);
+}
+

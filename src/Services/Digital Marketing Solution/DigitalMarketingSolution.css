@@ -1,0 +1,95 @@
+.image-container {
+    position: relative;
+    margin-bottom: 0;
+    border: 0;
+}
+
+.banner-text {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+}
+
+.banner-para {
+    position: absolute;
+    top: 45%;
+    right: 7%;
+}
+
+.vector_image {
+    position: absolute;
+    top: 45%;
+    left: 33%;
+}
+
+.container-3 {
+    background-color: #D8E7EF;
+    border-radius: 15px;
+}
+
+.Contact_Now_Button {
+    padding: 25px;
+    border-radius: 50%;
+}
+
+.Contact_Now_Button:hover {
+    background-color: #C81E61;
+    transition: all 0.7s ease-in;
+}
+
+.social-links-icon {
+    color: white;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links-icon svg {
+    height: 25px;
+    width: 25px;
+}
+
+.d-inline {
+    font-size: 14px;
+}
+
+.digital-marketing {
+    background-color: #E4EFFD;
+}
+
+.items {
+    padding: 8px;
+}
+
+.facebook-marketing {
+    height: 100%;
+}
+
+.card-left {
+    height: 100%;
+    background-color: #D9D2F3;
+    border-radius: 15px;
+}
+
+.card-right {
+    height: 100%;
+    background-color: #FFCFE2;
+    border-radius: 15px;
+}
+
+.linkedin-marketing-left {
+    height: 100%;
+}
+
+.linkedin-marketing-right {
+    height: 100%;
+}
+
+.strategy-cards {
+    height: 100%;
+    border: 1px solid white;
+    border-radius: 15px;
+}

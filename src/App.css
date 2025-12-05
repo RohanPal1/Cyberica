@@ -1,0 +1,15 @@
+.App {
+  text-align: center;
+}
+
+.image-container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 576px) {
+  .image-container {
+    height: 180px;
+  }
+}

@@ -1,0 +1,57 @@
+@media (min-width: 992px) {
+    .ms-lg-4 {
+      margin-left: 12.5rem !important;
+    }
+}
+
+/* Multi-level dropdown CSS */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -1px;
+}
+
+/* Optional: Hover to show submenu */
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+
+/* Apply hover styles to all nav links and dropdown items */
+.navbar-nav .nav-link:hover,
+.navbar-nav .dropdown-item:hover,
+.navbar-nav .dropdown-toggle:hover {
+  background-color: #C81E61 !important;
+  color: white !important;
+}
+
+/* Optional: for smooth hover transitions */
+.navbar-nav .nav-link,
+.navbar-nav .dropdown-item,
+.navbar-nav .dropdown-toggle {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.lets-talk-btn {
+  background-color: #C81E61;
+  border-color: #C81E61;
+}
+
+.lets-talk-btn:hover {
+  background-color: white;
+  transition: all 0.7s ease-in;
+  border-color: #C81E61;
+  color: #052343;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+  background-color: white;
+}

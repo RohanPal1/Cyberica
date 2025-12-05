@@ -1,0 +1,118 @@
+.image-container {
+    position: relative;
+    margin-bottom: 0;
+    border: 0;
+}
+
+.banner-text {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+}
+
+.banner-para {
+    position: absolute;
+    top: 45%;
+    right: 7%;
+}
+
+
+.container-3 {
+    background-color: #D8E7EF;
+    border-radius: 15px;
+}
+
+.Contact_Now_Button {
+    padding: 25px;
+    border-radius: 50%;
+}
+
+.Contact_Now_Button:hover {
+    background-color: #C81E61;
+    transition: all 0.7s ease-in;
+}
+
+.social-links-icon {
+    color: white;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links-icon svg {
+    height: 25px;
+    width: 25px;
+}
+
+.slick-dots {
+    visibility: hidden;
+}
+
+.brands-card {
+    background-color: #F1F6FC;
+    border-radius: 15px;
+}
+
+.vector_image {
+    position: absolute;
+    top: 45%;
+    left: 33%;
+}
+
+.brands-slider {
+    background-color: #F1F6FC;
+    border-radius: 15px;
+}
+
+.slide_image {
+    width: 100px;
+}
+
+.slick-next::before, .slick-prev::before {
+    font-size: 20px;
+    line-height: 1;
+    opacity: .75;
+    color: #111;
+    border: 1px solid #1b89ea;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.internal-card-1 {
+    background-color: #FFCFE2;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.internal-card-2 {
+    background-color: #E4EFFD;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.internal-card-3 {
+    background-color: #D9D2F3;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.internal-card-4 {
+    background-color: #ECE8E5;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.internal-card-5 {
+    background-color: #FFD8CE;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.internal-card-6 {
+    background-color: #E8E6CD;
+    border-radius: 15px;
+    height: 100%;
+}

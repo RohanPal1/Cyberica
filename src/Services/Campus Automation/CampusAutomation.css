@@ -1,0 +1,43 @@
+.image-container {
+    position: relative;
+    margin-bottom: 0;
+    border: 0;
+}
+
+.banner-text {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+}
+
+.banner-para {
+    position: absolute;
+    top: 45%;
+    right: 6%;
+}
+
+.main-feature-container-1 {
+    background-color: #D9D2F3;
+    border-radius: 15px;
+}
+
+.main-feature-container-2 {
+    background-color: #FFCFE2;
+    border-radius: 15px;
+}
+
+.main-feature-container-3 {
+    background-color: #E4EFFD;
+    border-radius: 15px;
+}
+
+.main-feature-container-4 {
+    background-color: #ECE8E5;
+    border-radius: 15px;
+}
+
+.vector_image {
+    position: absolute;
+    top: 45%;
+    left: 33%;
+}
